@@ -1,0 +1,28 @@
+/* Smooth scrolling for navigation */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Offset for fixed navbar */
+section {
+    scroll-margin-top: 70px;
+}
+
+/* Basic hover effects for cards */
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Ensure the Map fits correctly */
+iframe {
+    border: 0;
+    width: 100%;
+}
+
+/* Custom Profile Image Styling */
+.profile-pic {
+    /* Ensures the image is square before clipping into a circle */
+    aspect-ratio: 1 / 1;
+    object-fit: cover; /* Prevents stretching */
+}
